@@ -5,7 +5,7 @@ description: Decide whether a keyword belongs to a service page, article, pricin
 intro: A useful keyword can still be assigned to the wrong page. This guide helps you name one URL as the primary owner, give adjacent pages clear supporting roles, and choose the right repair before another brief is written.
 author: Lara
 date: 2026-09-07
-updatedDate: 2026-09-18
+updatedDate: 2026-12-03
 readTime: 9 min read
 tags: SEO, Search Intent, Content Strategy, Keyword Mapping, Content Cannibalisation, Website Architecture
 topics: SEO & Search, Content & Brand
@@ -102,6 +102,8 @@ The [SEO service page](/services/seo) is the commercial destination when someone
 These are architecture examples, not performance evidence. Their existence does not prove traffic, rankings, conversions, or commercial outcomes. The useful lesson is that pricing, comparison, and service evaluation are distinct jobs that can support one another.
 
 ## Resolve two URLs competing for one job
+
+If several existing URLs already appear for the same search, first [diagnose the overlap in Search Console](/insights/keyword-cannibalisation-search-console-diagnostic-guide) before deciding whether a repair is warranted.
 
 Start by comparing search-job overlap and current owner fit. Search-job overlap is high when two pages answer the same decision with substantially the same evidence. Owner fit is high when a page's purpose, content, proof, and next action match that decision.
 
