@@ -16,7 +16,7 @@ relatedPosts: google-search-console-generative-ai-report-guide, google-ai-overvi
 
 A reporting question often arrives after the person who used to download the data has left. The team wants to compare pages over a longer period, combine Search Console data with other information, or reproduce a monthly analysis. No one is quite sure where the old files are or which filters were used.
 
-Search Console bulk data export can give that team an ongoing, queryable dataset in BigQuery. It's useful when someone will maintain the Cloud project and turn the data into decisions. If an occasional report download or Search Console API extraction already answers the question, adding a database and its administration may be unnecessary.
+Search Console bulk data export can give that team an ongoing, queryable dataset in BigQuery. Once it's flowing, our guide to [analysing Search Console data in BigQuery](/insights/analyse-search-console-bigquery-export-guide) shows how to investigate pages and visible queries. It's useful when someone will maintain the Cloud project and turn the data into decisions. If an occasional report download or Search Console API extraction already answers the question, adding a database and its administration may be unnecessary.
 
 Before setting anything up, agree what you want to measure and who will use it. The export is prospective. Google says the first delivery contains data for the day of export, so arrange any earlier history separately through [Search Console reports or the API](https://support.google.com/webmasters/answer/12917675). Check the limits of those options before promising a complete historical backfill.
 
